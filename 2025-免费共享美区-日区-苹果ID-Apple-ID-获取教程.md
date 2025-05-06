@@ -14,6 +14,8 @@
 - 🇺🇸 美国（美区）  
 - 🇯🇵 日本（日区）
 
+![共享苹果ID](https://pic.buykjzh.vip/image/6b3dbd3b48b6dc396ddc3ef344083310.png)
+
 ---
 
 ## 📲 使用方法
